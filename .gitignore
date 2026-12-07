@@ -1,0 +1,28 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Python virtual environment (recreated via setup-new-machine.bat)
+tts/.venv/
+__pycache__/
+*.pyc
+
+# Local secrets & API keys (NEVER commit)
+data/settings.json
+.env
+.env.local
+
+# Heavy generated media artifacts (regenerated locally)
+data/previews/
+data/projects/*/audio/
+data/projects/*/exports/
+data/projects/*/assets/*
+*.wav
+*.mp4
+*.mov
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

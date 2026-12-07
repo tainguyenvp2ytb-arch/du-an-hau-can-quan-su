@@ -1,0 +1,509 @@
+{
+  "episode_id": "ep01-aircraft-carrier-economics",
+  "title": "Why a Single US Aircraft Carrier Actually Costs $50 Billion",
+  "alt_title": "The Insane Economics of a $13 Billion US Aircraft Carrier",
+  "target_wpm": 155,
+  "tone": "hybrid-wendover-perun",
+  "visual_theme": "defense-intelligence-dark",
+  "chapters": [
+    { "id": 0, "code": "00 // COLD OPEN", "title": "The $13 Billion Parking Garage" },
+    { "id": 1, "code": "01 // THE STICKER PRICE ILLUSION", "title": "What $13.3 Billion Doesn't Buy" },
+    { "id": 2, "code": "02 // THE DAILY BURN RATE", "title": "Inside the $6.5 Million/Day Myth" },
+    { "id": 3, "code": "03 // THE MONOPOLY & CONCURRENCY TAX", "title": "Why Building One Costs $13.3 Billion" },
+    { "id": 4, "code": "04 // THE 50-YEAR ICEBERG", "title": "Refueling, Disposal & The Rule of Three" },
+    { "id": 5, "code": "05 // THE PLOT TWIST", "title": "Why the Math Works — And Where It Breaks" },
+    { "id": 6, "code": "06 // STRATEGIC TAKEAWAY", "title": "The Price of Sovereign Airpower" }
+  ],
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "chapter_id": 0,
+      "title": "The Sticker Price Lie",
+      "visual_component": "KineticHeroCounter",
+      "visual_props": {
+        "blueprint": "cvn-78-topdown",
+        "counter_steps": [
+          { "label": "HEADLINE PRICE", "value": "$13.3B", "color": "#38BDF8" },
+          { "label": "WITH AIR WING", "value": "$18.8B", "color": "#F59E0B" },
+          { "label": "STRIKE GROUP", "value": "$30.0B", "color": "#F59E0B" },
+          { "label": "50-YEAR LIFECYCLE", "value": "$50.0B+", "color": "#EF4444" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "13.3 billion dollars", "action": "lock_counter_13_3b" },
+        { "trigger_phrase": "wildly too low", "action": "glitch_red_alert" },
+        { "trigger_phrase": "floating nuclear parking garage", "action": "strip_planes_from_deck" }
+      ],
+      "sfx_cue": "sonar_ping_low_drone",
+      "music_mood": "tense_minimal_pulse",
+      "source_citation": "CRS Report RS20643 — Navy Ford (CVN-78) Class Aircraft Carrier Program",
+      "narration_text": "If you look up the most expensive warship ever built, you will almost immediately run into the same headline: the USS Gerald R. Ford, at 13.3 billion dollars. That number gets repeated in congressional hearings, viral infographics, and endless arguments about defense spending. And strictly speaking, according to the Congressional Research Service, it is accurate. Except in every way that actually matters to defense economics, 13.3 billion dollars is a lie. Not because the figure is exaggerated, but because it is wildly too low. When the United States Navy writes a 13.3-billion-dollar check for a Gerald R. Ford-class supercarrier, it does not get a combat-ready force. It gets an empty, floating nuclear parking garage. There are no stealth fighters parked on that four-and-a-half-acre flight deck. There are no early-warning radar planes, no helicopters, no escorting destroyers, no attack submarine hunting quietly below the hull, and not a single drop of aviation fuel in the tanks."
+    },
+    {
+      "scene_id": "S02",
+      "chapter_id": 0,
+      "title": "The Floating Economy Thesis",
+      "visual_component": "TacticalChapterHUD",
+      "visual_props": {
+        "headline": "NOT A WEAPON — A FLOATING SOVEREIGN ECONOMY",
+        "stats_strip": [
+          { "label": "HULL PROCUREMENT", "value": "$13.32B" },
+          { "label": "STRIKE GROUP HARDWARE", "value": "~$30B" },
+          { "label": "MID-LIFE OVERHAUL", "value": "$5.1B" },
+          { "label": "50-YR LIFECYCLE", "value": "$50B+" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "north of 5.1 billion dollars", "action": "highlight_rcoh_stat" },
+        { "trigger_phrase": "50-billion-dollar threshold", "action": "highlight_lifecycle_stat" },
+        { "trigger_phrase": "more rational than it looks", "action": "transition_to_ch1" }
+      ],
+      "sfx_cue": "hud_click_sequence",
+      "music_mood": "tense_minimal_pulse",
+      "source_citation": "US Navy / CBO Lifecycle Cost Estimates; HII CVN-75 RCOH Contract",
+      "narration_text": "And the acquisition bill is only the cover charge. Twenty-five years into the ship's life, engineers will have to drag it into a dry dock, slice open the flight deck and hull, and perform a mid-life nuclear refueling and overhaul that now costs north of 5.1 billion dollars. Half a century later, when the steel is finally worn out, you cannot just tow a hundred-thousand-ton radioactive warship to a scrapyard in South Asia — throwing it away legally can cost anywhere from four hundred million to over a billion dollars. Add up construction, fifty years of operation, mid-life surgery, and disposal, and a single carrier crosses the 50-billion-dollar threshold before you even count the aircraft and escorts that keep it alive. So why does the United States keep signing that check? To answer that — and to see why the math is somehow more rational than it looks, right up until the exact point where modern missiles threaten to break it — we have to stop treating an aircraft carrier like a ship, and audit it like a floating sovereign economy."
+    },
+    {
+      "scene_id": "S03",
+      "chapter_id": 1,
+      "title": "The Empty Hull Baseline",
+      "visual_component": "UnitCostBreakdown",
+      "visual_props": {
+        "asset_name": "USS GERALD R. FORD (CVN-78)",
+        "total_label": "$13.32 BILLION (HULL ONLY)",
+        "items": [
+          { "name": "Hull, Mechanical & Nuclear Propulsion (A1B)", "share_pct": 52, "color": "#38BDF8" },
+          { "name": "Non-Recurring Design & R&D (Lead Ship)", "share_pct": 24, "color": "#F59E0B" },
+          { "name": "Launch, Recovery & Combat Systems (EMALS/AAG/Radar)", "share_pct": 24, "color": "#EF4444" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "13.32 billion", "action": "reveal_total_badge" },
+        { "trigger_phrase": "two A1B nuclear reactors", "action": "highlight_propulsion" },
+        { "trigger_phrase": "ounce of offensive airpower", "action": "dim_hull_blueprint" }
+      ],
+      "sfx_cue": "data_sweep_in",
+      "music_mood": "analytical_steady",
+      "source_citation": "CRS Report RS20643 (CVN-78 final procurement ~$13,316.5M in then-year dollars)",
+      "narration_text": "Let us start with the balance sheet on day one. According to Congressional Research Service Report RS20643, the final procurement cost of the lead ship, USS Gerald R. Ford, landed at roughly 13.32 billion dollars. That buys you a 100,000-ton floating airfield powered by two A1B nuclear reactors capable of generating roughly three times the electrical output of the older Nimitz class. It buys you the catapults, the arresting gear, the radars, and the lead-ship engineering bills required to design the entire class. What it does not buy you is the thing that actually justifies the ship's existence: airplanes. Without its Carrier Air Wing, a 13.3-billion-dollar supercarrier is just the world's fastest, best-defended steel barge. It cannot project an ounce of offensive airpower."
+    },
+    {
+      "scene_id": "S04",
+      "chapter_id": 1,
+      "title": "Pricing the Carrier Air Wing",
+      "visual_component": "UnitCostBreakdown",
+      "visual_props": {
+        "asset_name": "MODERN CARRIER AIR WING (CVW — ~65-70 AIRCRAFT)",
+        "total_label": "$5.0B – $6.0B HARDWARE VALUE",
+        "items": [
+          { "name": "24x F/A-18E/F Super Hornet (~$70M ea)", "value": "$1.68B", "share_pct": 31, "color": "#38BDF8" },
+          { "name": "12x F-35C Lightning II (~$112M ea)", "value": "$1.34B", "share_pct": 25, "color": "#38BDF8" },
+          { "name": "4x E-2D Advanced Hawkeye (~$205M ea)", "value": "$0.82B", "share_pct": 15, "color": "#F59E0B" },
+          { "name": "5x EA-18G Growler (~$75M ea)", "value": "$0.38B", "share_pct": 7, "color": "#10B981" },
+          { "name": "MH-60R/S Helos + CMV-22B Ospreys + Spares", "value": "$1.20B+", "share_pct": 22, "color": "#94A3B8" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "Super Hornets", "action": "highlight_f18" },
+        { "trigger_phrase": "F-35C stealth fighters", "action": "highlight_f35c" },
+        { "trigger_phrase": "nearly twice as much", "action": "pulse_e2d_amber" }
+      ],
+      "sfx_cue": "hud_tick_series",
+      "music_mood": "analytical_steady",
+      "source_citation": "CRS / US Navy Air Wing Composition & Recent Lot Flyaway Procurement Estimates",
+      "narration_text": "So let us stock the flight deck. A modern US Navy Carrier Air Wing carries roughly 65 to 70 aircraft, and every single airframe is engineered to survive being slammed onto a pitching steel runway at 150 miles per hour in corrosive salt air. First, you need your strike fighters: roughly 24 F/A-18E and F Super Hornets at around 70 million dollars apiece, adding 1.68 billion dollars, paired with a squadron of 12 fifth-generation F-35C stealth fighters at roughly 112 million each — another 1.34 billion. Next, you need electronic warfare to blind enemy radars: five EA-18G Growlers at around 75 million dollars each. Then come the four E-2D Advanced Hawkeyes — the turboprop radar planes with the giant rotating dish on their backs. Here is one of defense economics' favorite trivia facts: that propeller-driven radar plane costs over 200 million dollars per aircraft, nearly twice as much as a stealth F-35C. Why? Because you are buying low-volume, bleeding-edge airborne battle-management electronics packed into a specialized carrier airframe. Add eight to ten MH-60 Seahawk helicopters, a few CMV-22B Ospreys for cargo delivery, plus initial spare-parts packages and targeting pods, and your fully loaded Air Wing alone represents 5 to 6 billion dollars of hardware."
+    },
+    {
+      "scene_id": "S05",
+      "chapter_id": 1,
+      "title": "The Bodyguards: The $30 Billion Strike Group",
+      "visual_component": "SankeyMoneyFlow",
+      "visual_props": {
+        "title": "CARRIER STRIKE GROUP (CSG) — DEPLOYED CAPITAL STACK",
+        "total": "~$30.0 BILLION",
+        "nodes": [
+          { "source": "CSG Hardware Capital", "target": "CVN-78 Carrier Hull", "value": 13.3, "unit": "$B", "color": "#38BDF8" },
+          { "source": "CSG Hardware Capital", "target": "Carrier Air Wing (~70 Aircraft)", "value": 5.5, "unit": "$B", "color": "#F59E0B" },
+          { "source": "CSG Hardware Capital", "target": "4-5 Surface Escorts (DDG/CG)", "value": 8.5, "unit": "$B", "color": "#10B981" },
+          { "source": "CSG Hardware Capital", "target": "1x Virginia-Class Attack Sub", "value": 3.8, "unit": "$B", "color": "#A855F7" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "never sails alone", "action": "expand_escort_ring" },
+        { "trigger_phrase": "Arleigh Burke-class guided-missile destroyers", "action": "highlight_escorts" },
+        { "trigger_phrase": "28 and 32 billion dollars", "action": "lock_total_30b" }
+      ],
+      "sfx_cue": "radar_sweep_chime",
+      "music_mood": "analytical_steady",
+      "source_citation": "US Navy CSG Force Structure & CBO Shipbuilding Procurement Estimates",
+      "narration_text": "We are now at nearly 19 billion dollars — and the ship still cannot leave port for a combat zone. A supercarrier is an extraordinarily high-value target with limited organic long-range missile defense. It never sails alone. To keep it alive against enemy aircraft, cruise missiles, and submarines, the Navy wraps it in a Carrier Strike Group. Typically, that means four to five surface combatants — Aegis-equipped cruisers and Arleigh Burke-class guided-missile destroyers, each new Flight III hull running north of two billion dollars. Underneath the waves, screening ahead of the formation, cruises a nuclear fast-attack submarine like a Virginia-class boat, costing roughly three and a half to four billion dollars more. Put the entire combat package on one spreadsheet — hull, air wing, escorts, and submarine — and a single deployed US Carrier Strike Group concentrates somewhere between 28 and 32 billion dollars of military hardware into one patch of ocean. That is more than the entire annual defense budget of most NATO allies."
+    },
+    {
+      "scene_id": "S06",
+      "chapter_id": 2,
+      "title": "Fact-Checking the $6.5 Million/Day Myth",
+      "visual_component": "ReportQuoteCard",
+      "visual_props": {
+        "source_org": "CENTER FOR A NEW AMERICAN SECURITY (CNAS)",
+        "report_id": "CAPT. HENRY HENDRIX — 2013 STUDY (CBO / O&S CONTEXT)",
+        "quote": "The widely cited $6.5 million per day figure covers the ENTIRE Carrier Strike Group — carrier, air wing, escorts, submarine, and ~6,700 personnel — not just the hull.",
+        "highlight_words": ["$6.5 million per day", "ENTIRE Carrier Strike Group", "~6,700 personnel"],
+        "footnote": "Inflation-adjusted modern baseline: ~$7.5M–$8M+ / day (~$300k+ / hour)"
+      },
+      "sub_beats": [
+        { "trigger_phrase": "6.5 million dollars every single day", "action": "highlight_phrase_1" },
+        { "trigger_phrase": "entire Carrier Strike Group", "action": "highlight_phrase_2" },
+        { "trigger_phrase": "7.5 to 8 million dollars per day", "action": "reveal_inflation_footnote" }
+      ],
+      "sfx_cue": "highlighter_swipe",
+      "music_mood": "investigative_pulse",
+      "source_citation": "CNAS Study (Henry Hendrix, 2013); CBO Operation & Support Budget Analysis",
+      "narration_text": "Now let us address the second viral number you see everywhere online: that a US aircraft carrier burns 6.5 million dollars every single day. Before we analyze where that cash goes, let us do a quick fact-check — because in defense economics, sloppy accounting ruins good arguments. That 6.5-million-dollar figure traces back to a well-known 2013 study by retired Navy Captain Henry Hendrix at the Center for a New American Security. And crucially, it is not the daily bill for the carrier hull by itself. It is the amortized daily operating cost of the entire Carrier Strike Group: the carrier, the 70-aircraft air wing, five surface escorts, the attack submarine, and roughly 6,500 to 6,700 active-duty sailors and aviators. Of course, 2013 was a long time ago in defense inflation. Adjust for a decade of rising pay, fuel, and spare-parts costs, and running a full Strike Group today sits closer to 7.5 to 8 million dollars per day — roughly 300,000 dollars every single hour, twenty-four hours a day, whether a single bomb is dropped or not."
+    },
+    {
+      "scene_id": "S07",
+      "chapter_id": 2,
+      "title": "Where the Daily Burn Actually Goes",
+      "visual_component": "AnimatedDataChart",
+      "visual_props": {
+        "chart_type": "horizontal_bar",
+        "title": "PRIMARY DRIVERS OF DAILY CSG OPERATING BURN",
+        "subtitle": "Where ~$6.5M–$8M/day actually evaporates",
+        "series": [
+          { "label": "Aviation Ops (JP-5 Fuel, Flight-Hour Parts, Ordnance)", "value": 42, "unit": "%", "color": "#F59E0B" },
+          { "label": "Personnel (Pay, Healthcare, Food, Training Pipeline)", "value": 33, "unit": "%", "color": "#38BDF8" },
+          { "label": "Ship Maintenance, Escort Fuel & Nuclear Support", "value": 25, "unit": "%", "color": "#10B981" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "nuclear reactors", "action": "flash_zero_ship_fuel_note" },
+        { "trigger_phrase": "Aviation operations", "action": "expand_bar_aviation" },
+        { "trigger_phrase": "18,000 meals a day", "action": "expand_bar_personnel" }
+      ],
+      "sfx_cue": "chart_bar_pop",
+      "music_mood": "investigative_pulse",
+      "source_citation": "CBO Operation & Support (O&S) Analyses; US Navy Aviation & Personnel Baselines",
+      "narration_text": "So what is actually burning 300,000 dollars an hour? Here is a surprise: it is not the carrier's propulsion fuel. Because the carrier runs on nuclear reactors, the ship itself can steam at thirty knots for twenty-five years without visiting a gas station. The real financial furnace sits on the flight deck. Aviation operations — JP-5 jet fuel, high-wear spare parts, engine maintenance, and flight-hour consumables — eat the single largest slice of the daily operating budget. Every hour an F/A-18 or F-35C spends in the air generates tens of thousands of dollars in direct fuel and maintenance liabilities, and a deployed air wing flies constantly just to keep pilots qualified for night landings. Right behind aviation is human capital. Paying, feeding, training, and providing healthcare for nearly 7,000 personnel across the group is like running the municipal payroll of a small American town — except this town serves up to 18,000 meals a day on the carrier alone, desalinate hundreds of thousands of gallons of seawater, and operates its own hospital, dental clinic, and postal service. Finally, while the carrier is nuclear, its escorting cruisers and destroyers are not — they run on gas turbines gulping marine diesel."
+    },
+    {
+      "scene_id": "S08",
+      "chapter_id": 2,
+      "title": "The Invisible Umbilical Cord: UNREP Logistics",
+      "visual_component": "GlobalLogisticsMap",
+      "visual_props": {
+        "region": "global_maritime_chokepoints",
+        "routes": [
+          { "from": "Norfolk, VA", "to": "Mediterranean Sea", "type": "CSG Deployment", "color": "#38BDF8" },
+          { "from": "San Diego, CA", "to": "Yokosuka / Indo-Pacific", "type": "CSG Deployment", "color": "#38BDF8" },
+          { "from": "Logistics Hub", "to": "At-Sea UNREP Point", "type": "MSC Oiler & Dry Cargo", "color": "#F59E0B" }
+        ],
+        "callout": "MILITARY SEALIFT COMMAND: THE UNSEEN TAX ON POWER PROJECTION"
+      },
+      "sub_beats": [
+        { "trigger_phrase": "low on aviation fuel", "action": "pulse_fuel_warning" },
+        { "trigger_phrase": "Military Sealift Command", "action": "animate_unrep_supply_line" },
+        { "trigger_phrase": "professionals audit the oilers", "action": "show_logistics_overlay" }
+      ],
+      "sfx_cue": "radio_static_soft",
+      "music_mood": "analytical_steady",
+      "source_citation": "US Navy Military Sealift Command (MSC) / Combat Logistics Force Doctrine",
+      "narration_text": "Which brings us to the hidden logistic constraint that almost every armchair general misses: a nuclear carrier never runs out of reactor fuel, yet during high-intensity flight operations it runs low on aviation fuel, food, and munitions in a matter of days. That means your 30-billion-dollar Strike Group is permanently tethered to an invisible umbilical cord operated by Military Sealift Command. Every few days, fleet oilers and dry-cargo ammunition ships pull alongside the carrier while both vessels steam forward at twelve knots, stringing heavy cables across open water to pump hundreds of thousands of gallons of jet fuel and shuttle pallets of eggs, spare hydraulic pumps, and guided bombs. That Combat Logistics Force — ships, civilian mariner crews, overseas fuel depots, and supply hubs from Rota to Yokosuka — is the quiet overhead cost that turns a navy from a coastal defense force into a global superpower. Amateurs talk about aircraft carriers; professionals audit the oilers."
+    },
+    {
+      "scene_id": "S09",
+      "chapter_id": 2,
+      "title": "The Hidden Overtime Tax: Stretched Deployments",
+      "visual_component": "AnimatedDataChart",
+      "visual_props": {
+        "chart_type": "compounding_backlog",
+        "title": "THE COMPOUNDING COST OF EXTENDED DEPLOYMENTS",
+        "subtitle": "Every extra month at sea multiplies depot maintenance delays back home",
+        "series": [
+          { "label": "Standard 7-Month Cruise", "maintenance_index": 100, "color": "#10B981" },
+          { "label": "9-Month Extended Cruise", "maintenance_index": 145, "color": "#F59E0B" },
+          { "label": "Double-Pump / Back-to-Back Surge", "maintenance_index": 210, "color": "#EF4444" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "compounding debt", "action": "animate_backlog_curve" },
+        { "trigger_phrase": "saltwater corrosion", "action": "highlight_wear_factor" },
+        { "trigger_phrase": "retention bonuses", "action": "flash_human_cost_callout" }
+      ],
+      "sfx_cue": "hud_tick_series",
+      "music_mood": "investigative_pulse",
+      "source_citation": "GAO Navy Readiness & Sustainment Reports; CBO Operation & Support Reviews",
+      "narration_text": "There is also a nonlinear cost curve baked into those daily deployments that never shows up neatly in a single-day snapshot: deferred maintenance. When a regional crisis in the Middle East or the Western Pacific forces the Pentagon to extend a carrier's deployment from seven months to nine or ten months, the bill does not simply grow by thirty percent — it behaves like compounding debt. Saltwater corrosion, nonstop catapult launches, and high-tempo steaming push mechanical wear past planned tolerances. When the exhausted carrier finally limps back to port, its scheduled shipyard maintenance window stretches by months, creating a traffic jam that delays the next carrier waiting for a dry dock. Meanwhile, keeping experienced nuclear engineers and flight-deck technicians from walking away into high-paying civilian jobs after back-to-back cruises forces the Navy to pour tens of millions of dollars into reenlistment and retention bonuses. In naval economics, overworking a fleet today is just borrowing readiness from three years in the future at predatory interest rates."
+    },
+    {
+      "scene_id": "S10",
+      "chapter_id": 3,
+      "title": "Why Building One Costs $13.3B: The Sole-Source Monopoly",
+      "visual_component": "SupplyChainGraph",
+      "visual_props": {
+        "center_node": { "name": "NEWPORT NEWS SHIPBUILDING (HII)", "location": "Virginia, USA", "tag": "SOLE SOURCE MONOPOLY" },
+        "supplier_nodes": [
+          { "name": "Nuclear Propulsion Components", "states": "PA / NY / OH", "risk": "specialized" },
+          { "name": "EMALS & AAG Systems", "states": "General Atomics (CA/MS)", "risk": "bottleneck" },
+          { "name": "Heavy Naval Steel & Forgings", "states": "PA / IN", "risk": "bottleneck" },
+          { "name": "2,000+ Tier 2 & 3 Vendors", "states": "40+ US States", "risk": "normal" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "Newport News Shipbuilding", "action": "zoom_virginia_hub" },
+        { "trigger_phrase": "one shipyard in the entire country", "action": "lock_monopoly_badge" },
+        { "trigger_phrase": "more than 40 states", "action": "light_up_supplier_network" }
+      ],
+      "sfx_cue": "map_lock_beep",
+      "music_mood": "deep_structural",
+      "source_citation": "CRS Report RS20643; Huntington Ingalls Industries (HII) Industrial Base Reports",
+      "narration_text": "Still, even once you understand the Strike Group ecosystem, one question refuses to go away: why did the bare hull of the USS Gerald R. Ford jump from an original mid-2000s estimate of 10.5 billion dollars to 13.3 billion — a 23 percent overrun on an already astronomical price tag? The answer comes down to two classic laws of defense economics. The first is the Monopoly Problem. Look at a map of the United States. There is exactly one shipyard in the entire country capable of designing, building, and refueling a nuclear-powered aircraft carrier: Newport News Shipbuilding, a division of Huntington Ingalls Industries in Virginia. If the Navy dislikes the price, it cannot take its business across town to a competitor. There is no competitor. Worse, this is a mutual hostage situation. That shipyard sits atop a fragile pyramid of specialized nuclear suppliers, heavy steel foundries, and veteran welders spread across more than 40 states. If Congress pauses carrier orders for a few years to save money, those single-source suppliers go bankrupt or retool for commercial work, and rebuilding the industrial base later costs even more than keeping the assembly line warm."
+    },
+    {
+      "scene_id": "S11",
+      "chapter_id": 3,
+      "title": "The Concurrency Trap (GAO-17-575)",
+      "visual_component": "AnimatedDataChart",
+      "visual_props": {
+        "chart_type": "overrun_comparison",
+        "title": "THE CONCURRENCY TAX — CVN-78 COST GROWTH (GAO-17-575)",
+        "subtitle": "Installing four unproven core technologies simultaneously",
+        "series": [
+          { "label": "CVN-78 Total Hull Procurement", "baseline": "$10.5B", "actual": "$13.32B", "growth_pct": "+23%", "color": "#F59E0B" },
+          { "label": "EMALS (Electromagnetic Catapults)", "baseline": "Initial Est.", "actual": ">2x Cost", "growth_pct": ">+100%", "color": "#EF4444" },
+          { "label": "AAG (Advanced Arresting Gear)", "baseline": "Initial Est.", "actual": ">4x Dev Cost", "growth_pct": ">+300%", "color": "#EF4444" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "concurrency", "action": "flash_concurrency_definition" },
+        { "trigger_phrase": "past 100 percent growth", "action": "spike_emals_bar" },
+        { "trigger_phrase": "past 300 percent", "action": "spike_aag_bar" }
+      ],
+      "sfx_cue": "warning_beep_subtle",
+      "music_mood": "deep_structural",
+      "source_citation": "GAO-17-575 & Subsequent GAO Assessments of CVN-78 Key Technologies",
+      "narration_text": "The second culprit is a sin that defense auditors know by heart: concurrency. Concurrency is the bureaucratic gamble of starting construction on a multi-billion-dollar warship before its core technologies have finished testing on land. Imagine ordering a custom mansion while the engineers are still inventing concrete, electricity, and indoor plumbing — and charging you extra every time a pipe has to be ripped out of a finished wall. That is almost literally what happened on CVN-78. Instead of iterating gradually from the proven Nimitz design, the Navy bet on four major leap-ahead technologies at once: electromagnetic catapults called EMALS, Advanced Arresting Gear called AAG, a Dual Band Radar, and eleven electromagnetic Advanced Weapons Elevators. According to Government Accountability Office audits including GAO-17-575, the financial fallout was brutal. EMALS procurement costs blew past 100 percent growth over initial baselines. Development costs for the Advanced Arresting Gear surged past 300 percent, forcing major redesigns mid-program."
+    },
+    {
+      "scene_id": "S12",
+      "chapter_id": 3,
+      "title": "The Eleven Elevators & The Block-Buy Countermove",
+      "visual_component": "ReportQuoteCard",
+      "visual_props": {
+        "source_org": "U.S. GOVERNMENT ACCOUNTABILITY OFFICE (GAO)",
+        "report_id": "CVN-78 ACQUISITION & READINESS REVIEWS (2017–2021)",
+        "quote": "The Navy accepted delivery of USS Gerald R. Ford in 2017 with immature critical systems. Final certification of all 11 Advanced Weapons Elevators was not completed until late 2021.",
+        "highlight_words": ["accepted delivery", "2017", "11 Advanced Weapons Elevators", "late 2021"],
+        "footnote": "Navy Countermeasure: Two-Ship Block Buy (CVN-80 Enterprise + CVN-81 Doris Miller)"
+      },
+      "sub_beats": [
+        { "trigger_phrase": "weapons elevators", "action": "highlight_elevators" },
+        { "trigger_phrase": "late 2021", "action": "highlight_2021" },
+        { "trigger_phrase": "two-ship block-buy contracts", "action": "reveal_block_buy_footnote" }
+      ],
+      "sfx_cue": "highlighter_swipe",
+      "music_mood": "analytical_steady",
+      "source_citation": "GAO CVN-78 Reports; CRS RS20643 (CVN-80/CVN-81 Dual-Ship Block Buy)",
+      "narration_text": "And then there were the weapons elevators. On an aircraft carrier, elevators moving bombs from deep armored magazines up to the flight deck are the literal arteries of combat sortie generation. The Ford replaced old hydraulic cables with electromagnetic linear motors — without first building a full land-based prototype to iron out the software and structural quirks. When the Navy formally accepted delivery of the ship in 2017, the elevators were not finished. For years afterward, GAO reports tracked the agonizingly slow march to certify them; the eleventh and final elevator was not turned over until late 2021. Senior Navy officials later admitted skipping an ashore prototype was a strategic mistake. To claw back some cost discipline on later ships, the Navy shifted toward two-ship block-buy contracts — ordering the future Enterprise, CVN-80, and Doris Miller, CVN-81, together. By guaranteeing Newport News and its suppliers predictable multi-year volume, the Navy can buy materials in bulk and harvest learning-curve efficiencies, shaving billions off follow-on hulls compared to one-by-one contracting."
+    },
+    {
+      "scene_id": "S13",
+      "chapter_id": 4,
+      "title": "The 50-Year Iceberg & Mid-Life Surgery (RCOH)",
+      "visual_component": "AnimatedDataChart",
+      "visual_props": {
+        "chart_type": "lifecycle_curve",
+        "title": "50-YEAR CUMULATIVE COST OF A SINGLE SUPERCARRIER (HULL ONLY)",
+        "subtitle": "Acquisition ($13.3B) is only ~25% of the $50B+ lifetime bill",
+        "milestones": [
+          { "year": 0, "cost_b": 13.3, "label": "Year 0: Commissioning ($13.3B)" },
+          { "year": 25, "cost_b": 31.0, "label": "Year 25: Mid-Life RCOH Spike (+$5.1B)" },
+          { "year": 50, "cost_b": 51.5, "label": "Year 50: Decommissioning & Disposal" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "70 percent of the total cost", "action": "shade_os_area_amber" },
+        { "trigger_phrase": "Refueling and Complex Overhaul", "action": "spike_year_25_rcoh" },
+        { "trigger_phrase": "exceeding 5.1 billion dollars", "action": "flash_truman_5_1b" }
+      ],
+      "sfx_cue": "data_sweep_in",
+      "music_mood": "deep_structural",
+      "source_citation": "US Navy RCOH Contracts (CVN-73 George Washington $2.8B / 2,117 days; CVN-75 Harry S. Truman $5.1B)",
+      "narration_text": "If you think 13.3 billion dollars to build the ship is painful, welcome to Rule Number One of Defense Economics: buying a major weapon system is almost never the most expensive part of owning it. Across a 50-year service life, Operation, Maintenance, and Support easily eat around 70 percent of the total cost, pushing a single supercarrier's lifetime bill past 50 billion dollars — again, without counting its jets or escorts. The most dramatic spike on that 50-year cost curve hits right at year twenty-five. It is called the Refueling and Complex Overhaul, or RCOH. Because a carrier's nuclear cores last roughly a quarter century, the ship returns to Newport News, gets lifted into dry dock, and has massive sections of its flight deck and hull cut straight open so engineers can extract spent nuclear fuel and install fresh cores, while simultaneously gutting and rebuilding combat systems, plumbing, catapults, and living quarters. This is supposed to take three to four years. In practice, industrial bottlenecks can stretch it brutally: USS George Washington's overhaul dragged on for 2,117 days at roughly 2.8 billion dollars. And inflation plus aging infrastructure have pushed the price straight up — for USS Harry S. Truman, the Navy awarded Newport News a contract exceeding 5.1 billion dollars just to refuel and modernize a ship it already owned. That single mid-life tune-up costs more than building two brand-new Arleigh Burke destroyers from scratch."
+    },
+    {
+      "scene_id": "S14",
+      "chapter_id": 4,
+      "title": "The Final Bill: How Much It Costs to Throw Away a Carrier",
+      "visual_component": "ReportQuoteCard",
+      "visual_props": {
+        "source_org": "U.S. GOVERNMENT ACCOUNTABILITY OFFICE",
+        "report_id": "GAO-18-523 — AIRCRAFT CARRIER DISMANTLEMENT & DISPOSAL",
+        "quote": "Preliminary Navy estimates to dismantle USS Enterprise (CVN-65) at a public naval shipyard ranged from $1.05 billion to $1.55 billion — before commercial re-competition brought a fixed-price contract down to ~$418 million.",
+        "highlight_words": ["$1.05 billion to $1.55 billion", "commercial re-competition", "$418 million"],
+        "footnote": "Commercial dismantlement of CVN-65 slated to run through 2030."
+      },
+      "sub_beats": [
+        { "trigger_phrase": "USS Enterprise, CVN-65", "action": "show_enterprise_badge" },
+        { "trigger_phrase": "1.05 and 1.55 billion dollars", "action": "highlight_public_estimate" },
+        { "trigger_phrase": "418 million dollars", "action": "highlight_commercial_win" }
+      ],
+      "sfx_cue": "hud_click_sequence",
+      "music_mood": "analytical_steady",
+      "source_citation": "GAO-18-523 (2018); US Navy NorthStar Commercial Dismantlement Contract (~$418M after re-competition)",
+      "narration_text": "And even after fifty years of service, the billing department is still not done with you. Consider the fate of the world's first nuclear-powered aircraft carrier, USS Enterprise, CVN-65. When the Navy retired her, it ran straight into an unprecedented disposal headache: how do you safely dismantle a 90,000-ton warship packed with eight decommissioned nuclear reactor compartments? In a 2018 audit, GAO-18-523, the Government Accountability Office examined the Navy's preliminary options. Doing the entire job inside a public naval shipyard — cutting out the reactor compartments for burial and recycling the hull — was projected to cost between 1.05 and 1.55 billion dollars, while tying up precious public dry docks desperately needed to repair active attack submarines. That forced a rare, genuine defense-economics success story. By turning to private commercial dismantlement — and after a bid protest triggered a fierce re-competition — the Navy ultimately locked in a firm-fixed-price commercial contract with NorthStar Maritime Dismantlement Services for roughly 418 million dollars, with work scheduled through 2030. Saving a billion dollars through competition is impressive — yet stop and appreciate the punchline: even the bargain-basement discount price to throw away one nuclear carrier is still nearly half a billion dollars."
+    },
+    {
+      "scene_id": "S15",
+      "chapter_id": 4,
+      "title": "The Rule of Three: Why Keeping ONE Carrier at Sea Requires Three",
+      "visual_component": "SankeyMoneyFlow",
+      "visual_props": {
+        "title": "THE RULE OF THREE — 10 U.S.C. § 8062 (11-CARRIER FLEET MATH)",
+        "total": "11 STATUTORY CARRIERS → ~3–4 DEPLOYED",
+        "nodes": [
+          { "source": "11 US Navy Carriers", "target": "Deployed / Forward Presence (3–4)", "value": 3.5, "unit": "CVNs", "color": "#10B981" },
+          { "source": "11 US Navy Carriers", "target": "Training / Workups / Surge (3–4)", "value": 3.5, "unit": "CVNs", "color": "#38BDF8" },
+          { "source": "11 US Navy Carriers", "target": "Deep Shipyard / RCOH Maintenance (4)", "value": 4.0, "unit": "CVNs", "color": "#EF4444" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "11 operational aircraft carriers", "action": "lock_statutory_11" },
+        { "trigger_phrase": "Rule of Three", "action": "split_3_lanes" },
+        { "trigger_phrase": "150-billion-dollar commitment", "action": "multiply_cost_3x" }
+      ],
+      "sfx_cue": "radar_sweep_chime",
+      "music_mood": "deep_structural",
+      "source_citation": "10 U.S.C. § 8062(b); RAND / US Navy Optimized Fleet Response Plan (OFRP 36-Month Cycle)",
+      "narration_text": "Now multiply everything we have audited so far by three. Because under Title 10 of the United States Code, Section 8062, Congress legally mandates that the US Navy maintain no fewer than 11 operational aircraft carriers. People often assume 11 carriers means America has 11 supercarriers patrolling the world's oceans at the same time. In reality, because of naval force-generation math known as the Rule of Three, an 11-carrier fleet typically keeps only three to four carriers deployed or immediately ready to surge at any given moment. Under the Navy's 36-month Optimized Fleet Response Plan, every carrier cycles through four relentless phases: deep shipyard maintenance, basic crew recertification, integrated Strike Group war games, and finally its deployment and sustainment window. For every single carrier flying sorties in the Indo-Pacific or the Mediterranean, a second carrier is training up or recovering to replace it, and a third is sitting torn apart in a shipyard. That is the ultimate hidden multiplier of carrier economics: guaranteeing one continuous floating airfield in a single strategic theater is never a 50-billion-dollar decision. Over fifty years, it is a 150-billion-dollar commitment."
+    },
+    {
+      "scene_id": "S16",
+      "chapter_id": 5,
+      "title": "The Plot Twist: Why the Ford-Class Math Actually Makes Sense",
+      "visual_component": "CostExchangeScale",
+      "visual_props": {
+        "title": "THE HIDDEN PAYOFF: UPFRONT R&D VS. 50-YEAR MANNING SAVINGS",
+        "left_side": {
+          "label": "CVN-78 COST OVERRUN",
+          "value": "+$2.8B",
+          "sublabel": "$10.5B Est. → $13.3B Final (Lead Ship)"
+        },
+        "right_side": {
+          "label": "50-YEAR CREW SAVINGS",
+          "value": "$4.0B – $5.0B",
+          "sublabel": "~600–700 Fewer Sailors Per Ship (~20% Cut)"
+        },
+        "verdict": "AUTOMATION PAYS BACK OVER 50 YEARS — PER HULL"
+      },
+      "sub_beats": [
+        { "trigger_phrase": "600 to 700 fewer sailors", "action": "tip_scale_right" },
+        { "trigger_phrase": "4 to 5 billion dollars", "action": "highlight_savings_green" },
+        { "trigger_phrase": "three times the electrical power", "action": "show_a1b_power_tag" }
+      ],
+      "sfx_cue": "scale_balance_chime",
+      "music_mood": "uplifting_analytical",
+      "source_citation": "US Navy Ford-Class Lifecycle Projections; Defense News / CRS RS20643",
+      "narration_text": "At this point, a reasonable taxpayer would slam the laptop shut and ask: why on earth does the United States keep building these things? Why spend 13.3 billion dollars to invent the Ford class instead of just churning out cheaper copies of the older Nimitz class? Here is the plot twist — because when you zoom out from a five-year congressional budget cycle to a fifty-year operating horizon, the Navy's logic stops looking crazy. Remember that personnel is one of the most relentless, inflation-sensitive costs in any modern military. Every sailor billet on a ship does not just cost a salary; over fifty years, it represents decades of recruiting, training, housing allowances, healthcare, and retirement obligations. Through automation, smarter deck layouts, and lower-maintenance nuclear plants, the Ford class was engineered to sail with roughly 600 to 700 fewer sailors than a Nimitz-class carrier — about a 20 percent cut in ship's company. According to Navy lifecycle projections, trimming that crew footprint saves an estimated 4 to 5 billion dollars per ship over its 50-year life. Even if the lead ship ate a 2.8-billion-dollar procurement overrun, every follow-on hull — Kennedy, Enterprise, Doris Miller — harvests those personnel savings while also delivering three times the electrical power margin for future radars, drones, and directed-energy weapons, plus higher daily aircraft sortie rates."
+    },
+    {
+      "scene_id": "S17",
+      "chapter_id": 5,
+      "title": "Nuclear vs. Conventional: Why Britain Said No and America Says Yes",
+      "visual_component": "UnitCostBreakdown",
+      "visual_props": {
+        "asset_name": "NUCLEAR VS. CONVENTIONAL CARRIER ECONOMICS",
+        "total_label": "STRATEGIC TRADE-OFF COMPARISON",
+        "items": [
+          { "name": "HMS Queen Elizabeth (UK — Conventional, ~£3.1B–£3.5B / ~$4B)", "value": "~£96M/yr Hull O&M", "share_pct": 30, "color": "#10B981" },
+          { "name": "USS Gerald R. Ford (US — Nuclear CVN, $13.3B)", "value": "No Ship Fuel + Max JP-5 Space", "share_pct": 100, "color": "#38BDF8" }
+        ]
+      },
+      "sub_beats": [
+        { "trigger_phrase": "HMS Queen Elizabeth", "action": "highlight_uk_bar" },
+        { "trigger_phrase": "6.2 billion pounds", "action": "flash_uk_twin_price" },
+        { "trigger_phrase": "aviation fuel and guided munitions", "action": "highlight_us_magazine_advantage" }
+      ],
+      "sfx_cue": "hud_click_sequence",
+      "music_mood": "analytical_steady",
+      "source_citation": "UK Parliament / UK Defence Journal (Queen Elizabeth £6.2B pair, ~£96M/yr O&M); US GAO Nuclear vs. Conventional Carrier Studies",
+      "narration_text": "Still, another fair question follows: why insist on nuclear reactors at all? Look across the Atlantic at the Royal Navy's HMS Queen Elizabeth class. Britain built two massive 65,000-ton aircraft carriers for roughly 6.2 billion pounds total — around 3.1 to 3.5 billion pounds per ship — with day-to-day hull operating costs estimated near 96 million pounds a year. By choosing conventional gas turbines and electric motors instead of nuclear reactors, London dodged multi-billion-dollar nuclear refuelings, specialized nuclear shipyards, and billion-dollar radioactive disposal bills. So why does Washington refuse to copy Britain? Because of geography and magazine depth. A conventional carrier has to dedicate huge internal tanks to its own propulsion fuel, and during a 6,000-mile high-speed sprint across the Pacific it burns through that fuel rapidly, chaining the ship to vulnerable tankers before the fighting even starts. Going nuclear eliminates the ship's bunker-fuel tanks altogether — freeing up massive internal volume for extra aviation fuel and guided munitions. Britain built conventional carriers to optimize for budget reality; America buys nuclear carriers to optimize for global, high-speed endurance."
+    },
+    {
+      "scene_id": "S18",
+      "chapter_id": 5,
+      "title": "The Economics of Sovereign Airfields",
+      "visual_component": "GlobalLogisticsMap",
+      "visual_props": {
+        "region": "indo_pacific_and_middle_east",
+        "routes": [
+          { "from": "Fixed Land Bases (Japan/Guam/Gulf)", "to": "Crisis Zone", "type": "Host-Nation Permission Required", "color": "#EF4444" },
+          { "from": "Carrier Strike Group", "to": "700 Miles / 24 Hours Transit", "type": "4.5 Acres Sovereign US Territory", "color": "#10B981" }
+        ],
+        "callout": "ZERO HOST-NATION VETO + MOBILE GPS COORDINATES"
+      },
+      "sub_beats": [
+        { "trigger_phrase": "fixed land airbases", "action": "mark_static_bases_red" },
+        { "trigger_phrase": "diplomatic permission", "action": "show_veto_icon" },
+        { "trigger_phrase": "700 miles in a single day", "action": "animate_carrier_mobility_ring" }
+      ],
+      "sfx_cue": "radar_sweep_chime",
+      "music_mood": "analytical_steady",
+      "source_citation": "US Naval Doctrine & RAND / CSIS Indo-Pacific Basing Analyses",
+      "narration_text": "Now zoom out one level further: compare a supercarrier not against another ship, but against its only real substitute — a network of fixed land airbases overseas. Building, defending, and staffing hardened airbases across the Middle East and the Indo-Pacific also costs tens of billions of dollars. Worse, a land base carries two fatal strategic liabilities. First, it requires host-nation diplomatic permission. During a sensitive regional crisis, a foreign government can deny overflight rights or restrict combat sorties from its soil overnight, turning a multi-billion-dollar runway into a useless strip of concrete. Second, a land base has fixed GPS coordinates — every adversary knows exactly where it will be tomorrow morning. An aircraft carrier operating in international waters requires nobody's permission. It is four and a half acres of sovereign US territory that can relocate more than 700 miles in a single day. And if you tried to replicate a carrier's sustained sortie rate from continental US bases using long-range bombers and chains of aerial refueling tankers, the tanker fleet and flight-hour economics rapidly explode as well."
+    },
+    {
+      "scene_id": "S19",
+      "chapter_id": 5,
+      "title": "Where the Math Breaks: The Missile-Age Cost-Exchange Ratio",
+      "visual_component": "CostExchangeScale",
+      "visual_props": {
+        "title": "THE EXISTENTIAL ECONOMIC THREAT: COST-EXCHANGE RATIO",
+        "left_side": {
+          "label": "ANTI-SHIP BALLISTIC / CRUISE SALVO",
+          "value": "$5M – $20M / MISSILE",
+          "sublabel": "Asymmetric Offense (DF-21D / DF-26 / Hypersonics)"
+        },
+        "right_side": {
+          "label": "DEPLOYED CARRIER STRIKE GROUP",
+          "value": "~$30,000M ($30B)",
+          "sublabel": "Concentrated Capital + $4M+ SM-6 Interceptors"
+        },
+        "verdict": "DEFENDER MUST BE RIGHT 100% OF THE TIME — AT MASSIVE COST"
+      },
+      "sub_beats": [
+        { "trigger_phrase": "cost-exchange ratio", "action": "highlight_ratio_header" },
+        { "trigger_phrase": "5 to 20 million dollars", "action": "load_missile_side" },
+        { "trigger_phrase": "spending billions more", "action": "flash_red_warning" }
+      ],
+      "sfx_cue": "warning_beep_subtle",
+      "music_mood": "tense_minimal_pulse",
+      "source_citation": "CSIS Missile Defense Project; CRS Naval Modernization Reports",
+      "narration_text": "So the economic case for the supercarrier is far stronger than critics admit — right up until you collide with the single scariest equation in twenty-first-century warfare: the cost-exchange ratio. For decades after the Cold War, US carriers operated in permissive oceans where nobody could reliably find and hit a moving ship from a thousand miles away. Today, satellite constellations, long-range maritime drones, and anti-ship ballistic missiles like China's DF-21D and DF-26 have flipped that equation upside down. Even a sophisticated long-range anti-ship missile costs roughly 5 to 20 million dollars. The Strike Group it is hunting represents 30 billion dollars of concentrated capital and nearly 7,000 lives. Notice the brutal asymmetry: the attacker does not even need to sink the carrier to win the economic exchange. Merely forcing a 30-billion-dollar Strike Group to stay 1,000 miles offshore — outside the unrefueled combat radius of its F/A-18s and F-35Cs — neutralizes its return on investment. And defending the ship against mass salvos forces the Navy to burn multi-million-dollar SM-6 interceptors from finite destroyer vertical launch cells, while spending billions more on unmanned MQ-25 refueling tankers and next-generation long-range fighters just to keep the carrier relevant."
+    },
+    {
+      "scene_id": "S20",
+      "chapter_id": 6,
+      "title": "Strategic Takeaway & Bridge to Episode 2",
+      "visual_component": "TacticalChapterHUD",
+      "visual_props": {
+        "headline": "FINAL AUDIT: THE SOVEREIGN INSURANCE POLICY",
+        "stats_strip": [
+          { "label": "CVN-78 HULL", "value": "$13.32B" },
+          { "label": "FULL CSG VALUE", "value": "~$30B" },
+          { "label": "50-YR LIFECYCLE", "value": "$50B+" },
+          { "label": "SOVEREIGN DECK", "value": "4.5 ACRES" }
+        ],
+        "next_episode_tease": "NEXT: THE $20,000 DRONE VS. $4 MILLION MISSILE PROBLEM"
+      },
+      "sub_beats": [
+        { "trigger_phrase": "13.3 billion dollars", "action": "lock_summary_grid" },
+        { "trigger_phrase": "insurance policy", "action": "highlight_headline" },
+        { "trigger_phrase": "20,000-dollar drones", "action": "reveal_next_ep_tease" }
+      ],
+      "sfx_cue": "sonar_ping_fadeout",
+      "music_mood": "cinematic_resolve",
+      "source_citation": "Synthesis of CRS RS20643, GAO-17-575, GAO-18-523, CNAS, CBO, and 10 U.S.C. § 8062",
+      "narration_text": "Step back from the spreadsheets, and the mystery disappears. A US aircraft carrier is not priced like a normal warship because it is not a normal warship. On paper, the sticker says 13.3 billion dollars. Deployed with its air wing and escorts, it is a 30-billion-dollar floating fortress burning roughly 6.5 to 8 million dollars a day. Across fifty years — including a 5-billion-dollar mid-life nuclear surgery and a half-billion-dollar funeral — a single hull easily crosses 50 billion dollars, and keeping just one permanently on station requires three of them. America pays that bill because a supercarrier is effectively a 50-year insurance policy on global maritime trade, diplomatic leverage, and sovereign airpower that no foreign government can veto. The real question for the next thirty years is not whether the United States can afford a 13-billion-dollar hull. It is whether concentrating 30 billion dollars of capital onto one moving runway still makes financial sense in an era of cheap precision strike. Because that exact cost-exchange crisis is already playing out right now in the Red Sea and Eastern Europe — where militaries are being forced to fire 4-million-dollar interceptor missiles at 20,000-dollar drones. And breaking down that economic trap is exactly what we are auditing next."
+    }
+  ]
+}

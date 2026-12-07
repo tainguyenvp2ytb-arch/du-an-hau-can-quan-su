@@ -1,0 +1,487 @@
+{
+  "run_date": "2026-12-05",
+  "market": "US",
+  "niche": "Defense Economics & Military Logistics",
+  "already_produced_slugs": [
+    "ep01-aircraft-carrier-economics"
+  ],
+  "candidates": [
+    {
+      "idea_id": "IDEA-01",
+      "slug": "ep02-drone-vs-missile-economics",
+      "pillar": "Cost-Exchange Economics",
+      "recommended_title": "The $20,000 Drone vs. $4 Million Missile Problem: Why Air Defense Math Broke",
+      "alt_titles": [
+        "How $20,000 Drones Are Bankrupting $4 Million Air Defenses",
+        "The Red Sea Cost Trap: Why the US Navy Is Running Out of Missiles"
+      ],
+      "thumbnail_concept": "Split dark tactical radar screen: Left shows tiny $20K Shahed/OWA drone icon; Right shows gleaming $4M SM-6 missile leaving a VLS cell with amber ratio badge '200:1 COST TRAP'.",
+      "hook_paradox": "The US Navy achieved a near-perfect tactical intercept rate in the Red Sea — and still faced a strategic economic crisis, burning $2M SM-2s and $4M SM-6s against drones cheaper than a used Honda Civic.",
+      "target_search_keywords": [
+        "drone vs missile cost",
+        "US Navy SM-6 SM-2 cost Red Sea",
+        "why air defense missiles are so expensive",
+        "VLS magazine depth problem",
+        "cost exchange ratio warfare"
+      ],
+      "youtube_outliers": [
+        {
+          "channel": "Real Engineering",
+          "video_title": "The Age of Laser Warfare Has Begun",
+          "views_signal": "~1.8M views — massive demand for cheap counter-drone economics",
+          "angle_gap": "Focuses on laser physics; leaves open the full financial & VLS magazine-depth audit across SM-2, SM-6, SM-3, and APKWS/directed energy."
+        },
+        {
+          "channel": "Perun",
+          "video_title": "Air Defense Economics & Drone Attrition Essays",
+          "views_signal": "500k–1M+ views per hour-long slide deck",
+          "angle_gap": "Static slides & 60m length; our 25-min coded CostExchangeScale + GlobalLogisticsMap hits mainstream US CTR."
+        }
+      ],
+      "search_demand_signals": [
+        {
+          "source": "US Naval & Defense Media (Business Insider / TWZ / ASPI)",
+          "signal": "Sustained viral coverage of $2k–$35k OWA drones vs. $2.1M SM-2, $4M SM-6, and $10M–$30M SM-3 interceptors in the Red Sea."
+        },
+        {
+          "source": "Pentagon / Strategic Debates",
+          "signal": "Intense US congressional & Navy alarm over finite destroyer VLS cells, inability to reload at sea (forcing Djibouti port returns), and Pacific stockpile exhaustion."
+        }
+      ],
+      "scores": {
+        "viral_outlier_score": 96,
+        "search_demand_score": 95,
+        "evergreen_longevity_score": 88,
+        "rpm_monetization_safety": 90,
+        "code_visualizability_score": 97,
+        "longform_depth_score": 94
+      },
+      "score_rationale": "Highest viral CTR archetype ('$Cheap vs $Expensive') + active multi-year Red Sea/Ukraine/Pacific debate + seamless bridge from EP01 closing hook.",
+      "estimated_rpm_tier": "Very High ($13–$20 US RPM)",
+      "primary_sources_to_pull": [
+        "CRS Navy Aegis / Standard Missile Procurement Reports",
+        "CSIS Missile Defense Project Cost & Inventory Analyses",
+        "GAO Navy Munitions & Surface Combatant Sustainment Audits",
+        "DoD FY Procurement Books (SM-2, SM-6, ESSM unit costs)"
+      ],
+      "recommended_remotion_components": [
+        "KineticHeroCounter",
+        "CostExchangeScale",
+        "SankeyMoneyFlow",
+        "GlobalLogisticsMap",
+        "AnimatedDataChart",
+        "ReportQuoteCard"
+      ]
+    },
+    {
+      "idea_id": "IDEA-02",
+      "slug": "ep03-us-shipbuilding-crisis",
+      "pillar": "Defense Industrial Base",
+      "recommended_title": "Why America Can't Build Warships Fast Anymore (The 200x Gap Explained)",
+      "alt_titles": [
+        "The US Navy Shipbuilding Crisis: Why China Has 200x the Capacity",
+        "Why Every New US Warship Is Years Late and Billions Over Budget"
+      ],
+      "thumbnail_concept": "Top-down dry-dock blueprint split: US shipyard bar tiny vs. China 23M-ton commercial/naval bar towering over it, bold red/amber stamp: '200x CAPACITY GAP'.",
+      "hook_paradox": "The United States spent decades ruling every ocean on Earth — yet leaked US Office of Naval Intelligence data shows China now holds over 200 times America's shipbuilding capacity while Virginia-class subs run 3 years late.",
+      "target_search_keywords": [
+        "US Navy shipbuilding crisis",
+        "China 200x shipbuilding capacity",
+        "why can't the US build ships",
+        "Virginia class submarine delays",
+        "Constellation class frigate failure"
+      ],
+      "youtube_outliers": [
+        {
+          "channel": "Wendover Productions / PolyMatter",
+          "video_title": "Why the US Military Costs So Much / Industrial Capacity Essays",
+          "views_signal": "~2.9M views on Wendover military cost breakdown",
+          "angle_gap": "Broad overview; doesn't audit the specific ONI 200x tonnage gap, Virginia 3-year slippage, and Constellation frigate design collapse."
+        },
+        {
+          "channel": "Perun / US Defense Analysts",
+          "video_title": "Naval Shipbuilding & Industrial Base Bottlenecks",
+          "views_signal": "600k–1.2M+ views across US shipbuilding crisis videos",
+          "angle_gap": "Massive appetite for animated shipyard supply-chain maps + GAO/CBO multi-decade tonnage charts."
+        }
+      ],
+      "search_demand_signals": [
+        {
+          "source": "Office of Naval Intelligence (ONI) / Business Insider",
+          "signal": "Leaked authentic ONI slide showing >23M tons Chinese shipbuilding capacity vs. <100k tons US capacity went mega-viral across US social media & Congress."
+        },
+        {
+          "source": "GAO & CBO 2024–2026 Shipbuilding Reports",
+          "signal": "Block IV Virginia-class subs ~3 years behind, Constellation-class frigates >$1.3B and years delayed, skilled welder shortage & public dry-dock backlogs."
+        }
+      ],
+      "scores": {
+        "viral_outlier_score": 93,
+        "search_demand_score": 94,
+        "evergreen_longevity_score": 94,
+        "rpm_monetization_safety": 98,
+        "code_visualizability_score": 95,
+        "longform_depth_score": 96
+      },
+      "score_rationale": "Peak US search & bipartisan congressional obsession, 98/100 advertiser safety (pure factories/economics/trade), and decades-long evergreen relevance.",
+      "estimated_rpm_tier": "Ultra High ($15–$22 US RPM)",
+      "primary_sources_to_pull": [
+        "CBO Annual Analysis of the Navy's 30-Year Shipbuilding Plan",
+        "GAO Shipbuilding & Public Shipyard Infrastructure Reports",
+        "CRS Navy Force Structure & Constellation / Virginia Reports",
+        "ONI Commercial & Naval Shipbuilding Capacity Briefings"
+      ],
+      "recommended_remotion_components": [
+        "KineticHeroCounter",
+        "AnimatedDataChart",
+        "SupplyChainGraph",
+        "GlobalLogisticsMap",
+        "ReportQuoteCard",
+        "CostExchangeScale"
+      ]
+    },
+    {
+      "idea_id": "IDEA-03",
+      "slug": "ep04-f35-two-trillion-lifecycle",
+      "pillar": "Unit Economics & Sustainment",
+      "recommended_title": "Why the F-35 Actually Costs $2 Trillion (The Sustainment Trap Explained)",
+      "alt_titles": [
+        "Inside the $2 Trillion F-35 Program: Where the Money Really Goes",
+        "Why Buying an F-35 Is Cheap — And Owning One Costs $1.6 Trillion"
+      ],
+      "thumbnail_concept": "Stealth F-35C/A blueprint split into two sections: tiny blue 20% slice labeled 'BUY IT ($400B)' and massive glowing red 80% slice labeled 'MAINTAIN IT ($1.6 TRILLION)'.",
+      "hook_paradox": "The F-35's flyaway price dropped so low it is competitive with older 4th-gen jets — yet the GAO warns its total bill just crossed $2 trillion because sustainment jumped 44% to $1.6 trillion.",
+      "target_search_keywords": [
+        "F-35 2 trillion cost",
+        "F-35 TR-3 problem explained",
+        "F-35 maintenance cost per flight hour",
+        "is the F-35 worth the money",
+        "GAO F-35 report"
+      ],
+      "youtube_outliers": [
+        {
+          "channel": "Real Engineering / Sandboxx / Perun",
+          "video_title": "F-35 Economics, TR-3 & Sustainment Deep Dives",
+          "views_signal": "1M–4M+ views historically across F-35 cost/engineering videos",
+          "angle_gap": "Most videos are either blind hype or naive bashing; a balanced steel-man defense-economics audit of GAO-24-106703 ($6.6M/yr vs $4.1M target + TR-3 heat/cooling trap + why allies still buy it) wins both camps."
+        }
+      ],
+      "search_demand_signals": [
+        {
+          "source": "GAO-24-106703 & Follow-on Audits",
+          "signal": "Headline-making $2T+ lifecycle milestone through 2088, sustainment jumping from $1.1T to $1.6T (+44%), and spare parts tracking gaps."
+        },
+        {
+          "source": "YouTube & Defense Podcasts",
+          "signal": "Perpetual #1 searched US military aircraft keyword; renewed surge around TR-3 software/cooling bottlenecks and manned fighter vs. CCA drone debates."
+        }
+      ],
+      "scores": {
+        "viral_outlier_score": 92,
+        "search_demand_score": 96,
+        "evergreen_longevity_score": 95,
+        "rpm_monetization_safety": 95,
+        "code_visualizability_score": 94,
+        "longform_depth_score": 95
+      },
+      "score_rationale": "Highest evergreen US YouTube search volume of any single military platform, backed by fresh GAO-24-106703 numbers and rich debate.",
+      "estimated_rpm_tier": "Ultra High ($14–$21 US RPM)",
+      "primary_sources_to_pull": [
+        "GAO-24-106703 (F-35 Sustainment Costs & Readiness)",
+        "GAO F-35 TR-3 & Block 4 Modernization Reports",
+        "CRS Report RL30563 (F-35 Joint Strike Fighter Program)",
+        "DoD Selected Acquisition Report (SAR) — F-35"
+      ],
+      "recommended_remotion_components": [
+        "KineticHeroCounter",
+        "SankeyMoneyFlow",
+        "UnitCostBreakdown",
+        "AnimatedDataChart",
+        "ReportQuoteCard",
+        "SupplyChainGraph"
+      ]
+    },
+    {
+      "idea_id": "IDEA-04",
+      "slug": "ep05-us-nuclear-triad-1-7-trillion",
+      "pillar": "Unit Economics & Sustainment",
+      "recommended_title": "The $1.7 Trillion Nuclear Upgrade: How One Missile Program Exploded 81%",
+      "alt_titles": [
+        "Why Upgrading America's Nuclear Triad Costs $1.7 Trillion",
+        "Sentinel ICBM & B-21 Raider: The Insane Math of Nuclear Deterrence"
+      ],
+      "thumbnail_concept": "Triangular HUD diagram connecting Silo ($141B Sentinel +81%), B-21 Bomber ($203B), and Columbia Sub — center glowing amber: '$1.7 TRILLION'.",
+      "hook_paradox": "America's new Sentinel ICBM triggered a critical Nunn-McCurdy breach, exploding 81% from $77.7B to $141B — not mainly because of the rocket, but because digging new concrete holes and copper cables across the Midwest broke the budget.",
+      "target_search_keywords": [
+        "US nuclear triad modernization cost 1.7 trillion",
+        "Sentinel ICBM cost overrun Nunn-McCurdy",
+        "B-21 Raider cost Northrop Grumman loss",
+        "Columbia class submarine cost"
+      ],
+      "youtube_outliers": [
+        {
+          "channel": "Real Engineering / Mustard / Perun",
+          "video_title": "B-21 Raider & Nuclear Deterrence Economics",
+          "views_signal": "1M–3M+ views on B-21 / strategic bomber & nuclear infrastructure documentaries",
+          "angle_gap": "Connects the two opposite contract models side by side: Sentinel's +81% cost-plus infrastructure blowout vs. B-21's fixed-price contract forcing $2B+ contractor losses."
+        }
+      ],
+      "search_demand_signals": [
+        {
+          "source": "CBO / Pentagon Nunn-McCurdy Review",
+          "signal": "Sentinel ICBM jumping from $77.7B to ~$141B (+81%), first flight delayed ~4 years to ~2028; full triad modernization pegged at $1.7T+."
+        },
+        {
+          "source": "Defense Financial News (Breaking Defense / Air & Space Forces)",
+          "signal": "Northrop Grumman absorbing >$2B in cumulative fixed-price losses on B-21 Raider ($203B 30-year program) while ramping production 25%."
+        }
+      ],
+      "scores": {
+        "viral_outlier_score": 85,
+        "search_demand_score": 86,
+        "evergreen_longevity_score": 93,
+        "rpm_monetization_safety": 92,
+        "code_visualizability_score": 94,
+        "longform_depth_score": 95
+      },
+      "score_rationale": "Fascinating contract-economics contrast (Sentinel cost-plus explosion vs. B-21 fixed-price squeeze) with huge CBO/GAO datasets and strong US search curiosity.",
+      "estimated_rpm_tier": "Very High ($13–$20 US RPM)",
+      "primary_sources_to_pull": [
+        "CBO Projected Costs of U.S. Nuclear Forces",
+        "DoD Sentinel Nunn-McCurdy Certification & GAO Sentinel Reviews",
+        "CRS B-21 Raider & Columbia-Class Submarine Reports",
+        "Arms Control Association / FAS Nuclear Modernization Audits"
+      ],
+      "recommended_remotion_components": [
+        "SankeyMoneyFlow",
+        "AnimatedDataChart",
+        "CostExchangeScale",
+        "ReportQuoteCard",
+        "GlobalLogisticsMap"
+      ]
+    },
+    {
+      "idea_id": "IDEA-05",
+      "slug": "ep06-artillery-shell-industrial-paradox",
+      "pillar": "Defense Industrial Base",
+      "recommended_title": "The 155mm Shell Paradox: Why the World's Richest Economies Can't Make 'Cheap' Ammo",
+      "alt_titles": [
+        "Why America Struggles to Build 155mm Artillery Shells (The Industrial Bottleneck)",
+        "The Just-In-Time Trap: How Western Munitions Factories Ran Empty"
+      ],
+      "thumbnail_concept": "Factory assembly line blueprint of a 155mm shell with glowing red bottleneck icons on Forging, TNT/Propellant, and LAP — bold stat: 'TARGET: 100K/MO vs REALITY: 36K/MO'.",
+      "hook_paradox": "The United States can build stealth bombers and orbital rockets — yet scaling a 100-year-old forged steel 155mm artillery shell from 14,000 to 100,000 rounds a month stalled near 36,000 despite hundreds of millions poured into new Texas plants.",
+      "target_search_keywords": [
+        "155mm artillery shell shortage US production",
+        "why can't the US make enough artillery shells",
+        "US munitions industrial base CSIS GAO",
+        "defense industrial base bottleneck"
+      ],
+      "youtube_outliers": [
+        {
+          "channel": "Perun",
+          "video_title": "Artillery Economics & The 'Shell Hunger' / Industrial Capacity",
+          "views_signal": "800k–1.5M+ views — one of the highest-retention topics in defense economics",
+          "angle_gap": "Animated end-to-end chemical/forging supply chain graph (Radford propellant plant, Texas forging lines) + GAO audit of missing Pentagon munitions strategy."
+        }
+      ],
+      "search_demand_signals": [
+        {
+          "source": "GAO Munitions Industrial Base Audit",
+          "signal": "GAO found DoD lacked an overarching long-term munitions plan linking industrial funding to total war-plan requirements."
+        },
+        {
+          "source": "CSIS / Military Times Reports",
+          "signal": "Heavy US discussion of 14k -> 36k vs. 100k/month 155mm gap, ~$500M Texas plant delays, and Indo-Pacific precision munitions exhaustion timelines."
+        }
+      ],
+      "scores": {
+        "viral_outlier_score": 87,
+        "search_demand_score": 85,
+        "evergreen_longevity_score": 88,
+        "rpm_monetization_safety": 92,
+        "code_visualizability_score": 93,
+        "longform_depth_score": 91
+      },
+      "score_rationale": "Proven Perun mega-hit topic with deep industrial economics appeal (GOCO plants, propellants, forging presses) and strong CSIS/GAO backing.",
+      "estimated_rpm_tier": "High ($12–$18 US RPM)",
+      "primary_sources_to_pull": [
+        "GAO Defense Industrial Base & Munitions Strategy Reports",
+        "CSIS Empty Bins in a Wartime Environment (Munitions Stockpile Study)",
+        "US Army Organic Industrial Base (OIB) Modernization Reports"
+      ],
+      "recommended_remotion_components": [
+        "SupplyChainGraph",
+        "AnimatedDataChart",
+        "ReportQuoteCard",
+        "CostExchangeScale",
+        "SankeyMoneyFlow"
+      ]
+    },
+    {
+      "idea_id": "IDEA-06",
+      "slug": "ep07-lcs-and-zumwalt-procurement-autopsy",
+      "pillar": "Defense Industrial Base",
+      "recommended_title": "How the US Navy Spent $30+ Billion on Ships It Retired in 5 Years (LCS & Zumwalt)",
+      "alt_titles": [
+        "The $800,000 Bullet: Inside the Navy's Biggest Procurement Disasters",
+        "Why the US Navy Built Stealth Destroyers With Guns That Have No Ammo"
+      ],
+      "thumbnail_concept": "Wireframe blueprints of Zumwalt (DDG-1000) and LCS side-by-side with red stamp 'RETIRED AFTER 5 YEARS' and amber tag '$800,000 PER ROUND'.",
+      "hook_paradox": "The US Navy built a $4.4-to-$7 billion stealth destroyer whose main gun fired $800,000 shells so expensive they canceled the ammo — right alongside a 'cheap' coastal ship that doubled to $478 million and was scrapped after less than 5 years.",
+      "target_search_keywords": [
+        "Zumwalt destroyer failure cost",
+        "Littoral Combat Ship failure retired early",
+        "800000 dollar bullet Zumwalt",
+        "worst US military procurement failures"
+      ],
+      "youtube_outliers": [
+        {
+          "channel": "Perun / Military History & Audit Channels",
+          "video_title": "LCS & Zumwalt Procurement Failure Documentaries",
+          "views_signal": "700k–2M+ cumulative views across naval procurement failure deep dives",
+          "angle_gap": "Frames both ships not as memes, but as a textbook economic case study of the 'Death Spiral' (cutting 32 ships to 3 explodes unit R&D & ammo cost)."
+        }
+      ],
+      "search_demand_signals": [
+        {
+          "source": "YouTube Evergreen Search & GAO Reviews",
+          "signal": "High evergreen curiosity around $800k LRLAP rounds, USS Sioux City retired in <5 years, and billions spent retrofitting Zumwalt for hypersonic missiles."
+        },
+        {
+          "source": "GAO Shipbuilding 'Weak Business Cases' Reports",
+          "signal": "GAO explicitly links LCS & Zumwalt lessons directly to ongoing Constellation-class frigate problems."
+        }
+      ],
+      "scores": {
+        "viral_outlier_score": 89,
+        "search_demand_score": 86,
+        "evergreen_longevity_score": 96,
+        "rpm_monetization_safety": 97,
+        "code_visualizability_score": 92,
+        "longform_depth_score": 93
+      },
+      "score_rationale": "Insanely sticky storytelling hook ($800k ammo + 5-year retirement), 96/100 evergreen longevity, and teaches core defense economics ('the procurement death spiral').",
+      "estimated_rpm_tier": "Ultra High ($14–$20 US RPM)",
+      "primary_sources_to_pull": [
+        "GAO Littoral Combat Ship & Zumwalt Acquisition Reviews",
+        "CRS Report RL33741 (Navy Littoral Combat Ship Program)",
+        "CRS Report RL32109 (Navy DDG-1000 Zumwalt Program)"
+      ],
+      "recommended_remotion_components": [
+        "KineticHeroCounter",
+        "AnimatedDataChart",
+        "UnitCostBreakdown",
+        "ReportQuoteCard",
+        "CostExchangeScale"
+      ]
+    },
+    {
+      "idea_id": "IDEA-07",
+      "slug": "ep08-us-global-airlift-tanker-logistics",
+      "pillar": "Mega-Logistics",
+      "recommended_title": "The Real American Superpower: The Insane Economics of Global Military Airlift",
+      "alt_titles": [
+        "How the US Military Moves an Entire Army Anywhere on Earth in 48 Hours",
+        "Why Aerial Refueling Tankers Are the Secret Backbone of US Air Power"
+      ],
+      "thumbnail_concept": "Glowing dark world map with neon blue/amber C-17 & KC-46 air-bridge arcs radiating from US hubs through Ramstein, Al Udeid, and Guam — bold text: '48-HOUR GLOBAL REACH'.",
+      "hook_paradox": "Almost every nation buys fighter jets; almost nobody buys hundreds of flying gas stations and 200-ton cargo planes — which is why America's true military monopoly isn't stealth, it's the air bridge.",
+      "target_search_keywords": [
+        "US military logistics explained",
+        "how the US military deploys anywhere in 48 hours",
+        "C-17 Globemaster logistics cost",
+        "aerial refueling tanker economics KC-46"
+      ],
+      "youtube_outliers": [
+        {
+          "channel": "Wendover Productions",
+          "video_title": "The US Military's Massive Global Transportation System",
+          "views_signal": "~3.2M views — absolute mega-outlier validating US military logistics demand",
+          "angle_gap": "Updates and deepens Wendover's overview with USTRANSCOM financials, KC-46 tanker fixed-price overruns, and the Indo-Pacific 'tyranny of distance' math."
+        }
+      ],
+      "search_demand_signals": [
+        {
+          "source": "YouTube Mega-Outlier Proof",
+          "signal": "3.2M+ views on Wendover's military transport breakdown proves massive mainstream US fascination with Pentagon mega-logistics."
+        },
+        {
+          "source": "RAND / US Air Force Pacific Logistics Debates",
+          "signal": "Growing focus on vulnerable tanker fleets, KC-46 delays, and C-17 sustainment costs in Indo-Pacific scenarios."
+        }
+      ],
+      "scores": {
+        "viral_outlier_score": 91,
+        "search_demand_score": 84,
+        "evergreen_longevity_score": 97,
+        "rpm_monetization_safety": 99,
+        "code_visualizability_score": 98,
+        "longform_depth_score": 90
+      },
+      "score_rationale": "Directly validated by Wendover's 3.2M-view hit, 99/100 green-dollar safety, and jaw-dropping animated GlobalLogisticsMap visuals.",
+      "estimated_rpm_tier": "Ultra High ($15–$22 US RPM)",
+      "primary_sources_to_pull": [
+        "USTRANSCOM Annual Command & Budget Reports",
+        "GAO KC-46 Tanker & Airlift Readiness Audits",
+        "RAND Indo-Pacific Logistics & Tyranny of Distance Studies"
+      ],
+      "recommended_remotion_components": [
+        "GlobalLogisticsMap",
+        "SankeyMoneyFlow",
+        "UnitCostBreakdown",
+        "AnimatedDataChart",
+        "ReportQuoteCard"
+      ]
+    },
+    {
+      "idea_id": "IDEA-08",
+      "slug": "ep99-minor-uniform-accounting-rule",
+      "pillar": "Unit Economics & Sustainment",
+      "recommended_title": "Inside a Minor Pentagon Uniform Allowance Accounting Adjustment",
+      "alt_titles": [
+        "How DoD Adjusts Annual Clothing Stipends"
+      ],
+      "thumbnail_concept": "Plain accounting ledger with uniform icon.",
+      "hook_paradox": "Military clothing stipends adjust slightly each fiscal year for inflation.",
+      "target_search_keywords": [
+        "military clothing allowance FY2027"
+      ],
+      "youtube_outliers": [
+        {
+          "channel": "Generic Military Finance Blogs",
+          "video_title": "Annual Military Pay & Clothing Allowance Updates",
+          "views_signal": "5k–20k views — narrow active-duty HR utility only, zero viral outlier potential",
+          "angle_gap": "No broad documentary hook or strategic tension."
+        }
+      ],
+      "search_demand_signals": [
+        {
+          "source": "DoD Pay Tables",
+          "signal": "Routine administrative lookup by active-duty personnel only."
+        },
+        {
+          "source": "YouTube Search",
+          "signal": "No long-form documentary demand; fails 25-minute retention economics."
+        }
+      ],
+      "scores": {
+        "viral_outlier_score": 32,
+        "search_demand_score": 41,
+        "evergreen_longevity_score": 35,
+        "rpm_monetization_safety": 95,
+        "code_visualizability_score": 50,
+        "longform_depth_score": 30
+      },
+      "score_rationale": "Control candidate demonstrating hard-gate rejection of low-viral, low-search administrative topics.",
+      "estimated_rpm_tier": "Low reach",
+      "primary_sources_to_pull": [
+        "DFAS Clothing Allowance Tables",
+        "DoD Financial Management Regulation"
+      ],
+      "recommended_remotion_components": [
+        "AnimatedDataChart"
+      ]
+    }
+  ]
+}

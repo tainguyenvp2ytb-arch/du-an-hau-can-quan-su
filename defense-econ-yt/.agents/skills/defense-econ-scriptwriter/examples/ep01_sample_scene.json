@@ -1,0 +1,25 @@
+{
+  "scene_id": "S11",
+  "chapter_id": 3,
+  "title": "The Concurrency Trap (GAO-17-575)",
+  "visual_component": "AnimatedDataChart",
+  "visual_props": {
+    "chart_type": "overrun_comparison",
+    "title": "THE CONCURRENCY TAX — CVN-78 COST GROWTH (GAO-17-575)",
+    "subtitle": "Installing four unproven core technologies simultaneously",
+    "series": [
+      { "label": "CVN-78 Total Hull Procurement", "baseline": "$10.5B", "actual": "$13.32B", "growth_pct": "+23%", "color": "#F59E0B" },
+      { "label": "EMALS (Electromagnetic Catapults)", "baseline": "Initial Est.", "actual": ">2x Cost", "growth_pct": ">+100%", "color": "#EF4444" },
+      { "label": "AAG (Advanced Arresting Gear)", "baseline": "Initial Est.", "actual": ">4x Dev Cost", "growth_pct": ">+300%", "color": "#EF4444" }
+    ]
+  },
+  "sub_beats": [
+    { "trigger_phrase": "concurrency", "action": "flash_concurrency_definition" },
+    { "trigger_phrase": "past 100 percent growth", "action": "spike_emals_bar" },
+    { "trigger_phrase": "past 300 percent", "action": "spike_aag_bar" }
+  ],
+  "sfx_cue": "warning_beep_subtle",
+  "music_mood": "deep_structural",
+  "source_citation": "GAO-17-575 & Subsequent GAO Assessments of CVN-78 Key Technologies",
+  "narration_text": "The second culprit is a sin that defense auditors know by heart: concurrency. Concurrency is the bureaucratic gamble of starting construction on a multi-billion-dollar warship before its core technologies have finished testing on land. Imagine ordering a custom mansion while the engineers are still inventing concrete, electricity, and indoor plumbing — and charging you extra every time a pipe has to be ripped out of a finished wall. That is almost literally what happened on CVN-78. Instead of iterating gradually from the proven Nimitz design, the Navy bet on four major leap-ahead technologies at once: electromagnetic catapults called EMALS, Advanced Arresting Gear called AAG, a Dual Band Radar, and eleven electromagnetic Advanced Weapons Elevators. According to Government Accountability Office audits including GAO-17-575, the financial fallout was brutal. EMALS procurement costs blew past 100 percent growth over initial baselines. Development costs for the Advanced Arresting Gear surged past 300 percent, forcing major redesigns mid-program."
+}

@@ -1,0 +1,143 @@
+{
+  "id": "video-002-aircraft-carriers",
+  "code": "Video 002",
+  "title": "Why Modern Aircraft Carriers Are Nearly Impossible to Sink",
+  "summary": "Phân tích cấu trúc giáp nhiều lớp của tàu sân bay lớp Gerald R. Ford, đội hình hộ tống Aegis và chiến thuật phòng thủ tên lửa siêu vượt âm.",
+  "channel": "Defense Intel · Military Analysis",
+  "folderPath": "data/projects/video-002-aircraft-carriers",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "defaultVoice": "bm_lewis",
+  "bgmVolume": 0.14,
+  "parts": [
+    {
+      "id": "P0",
+      "label": "P0 · Hook & Cấu trúc nhóm tác chiến",
+      "packaging": {
+        "status": "locked",
+        "returns": 0,
+        "scores": [
+          9.5
+        ]
+      },
+      "script": {
+        "status": "locked",
+        "returns": 0,
+        "scores": [
+          9.6
+        ]
+      },
+      "voice": {
+        "status": "review",
+        "returns": 0,
+        "scores": [
+          9.2
+        ]
+      },
+      "footage": {
+        "status": "returned",
+        "returns": 1,
+        "scores": [
+          8.5
+        ]
+      },
+      "edit": {
+        "status": "pending",
+        "returns": 0,
+        "scores": []
+      }
+    },
+    {
+      "id": "P1",
+      "label": "P1 · Lá chắn phòng không 3 tầng Aegis",
+      "packaging": {
+        "status": "pending",
+        "returns": 0,
+        "scores": []
+      },
+      "script": {
+        "status": "review",
+        "returns": 0,
+        "scores": [
+          9.1
+        ]
+      },
+      "voice": {
+        "status": "pending",
+        "returns": 0,
+        "scores": []
+      },
+      "footage": {
+        "status": "pending",
+        "returns": 0,
+        "scores": []
+      },
+      "edit": {
+        "status": "pending",
+        "returns": 0,
+        "scores": []
+      }
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "t1",
+      "label": "A",
+      "status": "returned",
+      "returns": 1,
+      "score": 8.8,
+      "concept": "Carrier cross-section armor layers"
+    },
+    {
+      "id": "t2",
+      "label": "B",
+      "status": "locked",
+      "returns": 0,
+      "score": 9.5,
+      "concept": "Carrier strike group radar dome"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "c-1",
+      "partId": "P0",
+      "title": "Cảnh 0-1 · Mở đầu: Pháo đài nổi 100.000 tấn",
+      "type": "chapter-title",
+      "durationSec": 5.5,
+      "transition": "fade",
+      "narration": "A nuclear aircraft carrier never sails alone. It sits at the center of the deadliest defensive bubble ever built at sea.",
+      "voice": "bm_lewis",
+      "speed": 1,
+      "showSubtitles": true,
+      "topLabel": "NAVAL WARFARE // CARRIER STRIKE GROUP",
+      "headline": "FLOATING FORTRESS",
+      "subtext": "Inside the Layered Defense of a $13 Billion Supercarriers",
+      "accentColor": "#38bdf8"
+    },
+    {
+      "id": "c-2",
+      "partId": "P0",
+      "title": "Cảnh 0-2 · Chi phí đóng tàu USS Gerald R. Ford",
+      "type": "stat-counter",
+      "durationSec": 6,
+      "transition": "fade",
+      "narration": "At thirteen billion dollars per hull, the Gerald R. Ford class is the most expensive warship in human history.",
+      "voice": "bm_lewis",
+      "speed": 1,
+      "showSubtitles": true,
+      "topLabel": "US NAVY SHIPBUILDING PROGRAM",
+      "accentColor": "#38bdf8",
+      "counterConfig": {
+        "prefix": "$",
+        "startValue": 0,
+        "endValue": 13,
+        "suffix": "B",
+        "caption": "CONSTRUCTION COST · CVN-78 GERALD R. FORD",
+        "badgeText": "100,000 TONS DISPLACEMENT"
+      }
+    }
+  ],
+  "exports": [],
+  "updatedAt": "2026-12-05T01:48:05.548Z"
+}
